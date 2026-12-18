@@ -1,0 +1,11 @@
+#check whether is pangram
+a="thequickbrownfixjumpsoverthelazydog"
+s=set()
+for i in a:
+    if i.isalpha():
+        s.add(i.lower())
+        break
+if len(s)==26:
+    print("pangram")
+else:
+    print("not")

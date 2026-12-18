@@ -1,0 +1,14 @@
+n=19
+s=set()
+while n!=1 and n not in s:
+    s.add(n)
+    total=0
+    while n>0:
+        digit=n%10
+        total=total+digit*digit
+        n=n//10
+    n=total
+if n==1:
+    print("happy")
+else:
+    print("not happy")    

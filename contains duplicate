@@ -1,0 +1,10 @@
+
+s=[1,2,3,1]
+a=set()
+for i in s:
+    if i in a:
+        
+        print(True)
+    else:
+        a.add(i)
+print("after removed:",a)
